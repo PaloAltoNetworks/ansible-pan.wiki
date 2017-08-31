@@ -1,1 +1,1 @@
-Welcome to the ansible-pan wiki!
+.. include:: ../README.rst
