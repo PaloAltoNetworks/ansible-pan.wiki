@@ -1,1 +1,3 @@
-.. include:: README.rst
+For now use:
+
+http://panwansible.readthedocs.io/en/latest/
