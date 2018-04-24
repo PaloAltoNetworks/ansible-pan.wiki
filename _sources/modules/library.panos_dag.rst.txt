@@ -1,7 +1,0 @@
-library\.panos\_dag module
-==========================
-
-.. automodule:: library.panos_dag
-    :members:
-    :undoc-members:
-    :show-inheritance:

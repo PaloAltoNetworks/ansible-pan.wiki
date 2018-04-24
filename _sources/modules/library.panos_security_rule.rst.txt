@@ -1,7 +1,0 @@
-library\.panos\_security\_rule module
-=====================================
-
-.. automodule:: library.panos_security_rule
-    :members:
-    :undoc-members:
-    :show-inheritance:

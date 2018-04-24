@@ -1,7 +1,0 @@
-library\.panos\_query\_rules module
-===================================
-
-.. automodule:: library.panos_query_rules
-    :members:
-    :undoc-members:
-    :show-inheritance:

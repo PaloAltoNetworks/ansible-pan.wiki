@@ -1,7 +1,0 @@
-library\.panos\_admpwd module
-=============================
-
-.. automodule:: library.panos_admpwd
-    :members:
-    :undoc-members:
-    :show-inheritance:

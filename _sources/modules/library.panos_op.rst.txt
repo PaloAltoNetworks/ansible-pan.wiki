@@ -1,7 +1,0 @@
-library\.panos\_op module
-=========================
-
-.. automodule:: library.panos_op
-    :members:
-    :undoc-members:
-    :show-inheritance:
