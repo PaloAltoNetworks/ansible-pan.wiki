@@ -1,0 +1,35 @@
+library package
+===============
+
+.. automodule:: library
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+Submodules
+----------
+
+.. toctree::
+
+   library.panos_admin
+   library.panos_admpwd
+   library.panos_cert_gen_ssh
+   library.panos_check
+   library.panos_commit
+   library.panos_dag
+   library.panos_dag_tags
+   library.panos_import
+   library.panos_interface
+   library.panos_lic
+   library.panos_loadcfg
+   library.panos_match_rule
+   library.panos_mgtconfig
+   library.panos_nat_rule
+   library.panos_object
+   library.panos_op
+   library.panos_pg
+   library.panos_query_rules
+   library.panos_restart
+   library.panos_sag
+   library.panos_security_rule
+

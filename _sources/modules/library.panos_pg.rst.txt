@@ -1,0 +1,7 @@
+library\.panos\_pg module
+=========================
+
+.. automodule:: library.panos_pg
+    :members:
+    :undoc-members:
+    :show-inheritance:

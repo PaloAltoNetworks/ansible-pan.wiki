@@ -1,0 +1,7 @@
+library\.panos\_mgtconfig module
+================================
+
+.. automodule:: library.panos_mgtconfig
+    :members:
+    :undoc-members:
+    :show-inheritance:

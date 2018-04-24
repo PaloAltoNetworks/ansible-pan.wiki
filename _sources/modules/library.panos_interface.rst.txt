@@ -1,0 +1,7 @@
+library\.panos\_interface module
+================================
+
+.. automodule:: library.panos_interface
+    :members:
+    :undoc-members:
+    :show-inheritance:

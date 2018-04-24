@@ -1,0 +1,7 @@
+library\.panos\_match\_rule module
+==================================
+
+.. automodule:: library.panos_match_rule
+    :members:
+    :undoc-members:
+    :show-inheritance:

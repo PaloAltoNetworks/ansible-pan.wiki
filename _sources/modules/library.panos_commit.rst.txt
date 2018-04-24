@@ -1,0 +1,7 @@
+library\.panos\_commit module
+=============================
+
+.. automodule:: library.panos_commit
+    :members:
+    :undoc-members:
+    :show-inheritance:

@@ -1,0 +1,117 @@
+library package
+===============
+
+.. automodule:: library
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+Submodules
+----------
+
+.. automodule:: library.panos_admin
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_admpwd
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_cert_gen_ssh
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_check
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_commit
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_dag
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_dag_tags
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_import
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_interface
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_lic
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_loadcfg
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_match_rule
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_mgtconfig
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_nat_rule
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_object
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_op
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_pg
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_query_rules
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_restart
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_sag
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: library.panos_security_rule
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+

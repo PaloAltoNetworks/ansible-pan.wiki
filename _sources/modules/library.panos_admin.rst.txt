@@ -1,0 +1,7 @@
+library\.panos\_admin module
+============================
+
+.. automodule:: library.panos_admin
+    :members:
+    :undoc-members:
+    :show-inheritance:
