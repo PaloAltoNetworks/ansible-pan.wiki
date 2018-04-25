@@ -1,0 +1,5 @@
+The latest build can be found here:
+http://panwansible.readthedocs.io/en/latest/
+
+and development branch:
+http://panwansible.readthedocs.io/en/develop/
